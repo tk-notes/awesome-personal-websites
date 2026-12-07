@@ -73,7 +73,8 @@
 - [Jacky](https://jzhao.xyz)
 - [Railly Hugo](https://www.railly.dev)
 - [ahnest kitchen](https://ahnestkitchen.com)
-- [adammaj](https://github.com/adam-maj/adammaj.com)
+- [adammaj](https://adammaj.com)
+- [Moritz Heim](https://heimmoritz.xyz)
 
 ## AI & Machine Learning
 
