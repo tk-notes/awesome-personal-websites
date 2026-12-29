@@ -75,6 +75,7 @@
 - [ahnest kitchen](https://ahnestkitchen.com)
 - [adammaj](https://adammaj.com)
 - [Moritz Heim](https://heimmoritz.xyz)
+- [Nicole Fitzgerald](https://ninkle.github.io)
 
 ## AI & Machine Learning
 
